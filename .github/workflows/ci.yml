@@ -4,4 +4,4 @@ on:
   workflow_dispatch:
 jobs:
   call-reusable:
-    uses: sshedge-qcom-org/test-reusable-wf-src-1796734171/.github/workflows/reusable.yml@2f0f83141f54ffaf46b901b407405f9edc3deaf8 # v1
+    uses: sshedge-qcom-org/test-reusable-wf-src-1796734171/.github/workflows/reusable.yml@92fdff47b11cb754a12a05c15bd5c6168b70c552 # v2
